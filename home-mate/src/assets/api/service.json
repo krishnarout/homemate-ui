@@ -1,0 +1,55 @@
+{
+  "status": "SUCCESS",
+  "message": "Services fetched successfully",
+  "data": [
+    {
+      "serviceKey": "services-cleaning",
+      "serviceName": "Cleaning",
+      "subcategories": [
+        { "name": "House Cleaning", "price": 1500,"duration":"1hr","rating":"4.5" ,"img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Floor Cleaning", "price": 800,"duration":"1hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Chimney Cleaning", "price": 1200,"duration":"1hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Bathroom Cleaning", "price": 600,"duration":"1hr","rating":"4.5" ,"img":"assets/cleaning-3979441_1280.jpg"}
+      ]
+    },
+    {
+      "serviceKey": "services-cook",
+      "serviceName": "Cooking",
+      "subcategories": [
+        { "name": "Chopping", "price": 200,"duration":"1hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Cooking", "price": 300 ,"duration":"1hr","rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+         { "name": "Chopping", "price": 200,"duration":"1hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Cooking", "price": 300 ,"duration":"1hr","rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"}
+      ]
+    },
+     {
+      "serviceKey": "services-cloth",
+      "serviceName": "Cloths",
+      "subcategories": [
+        { "name": "ClothFolding", "price": 200,"duration":"1hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Clothironing", "price": 300,"duration":"3hr","rating":"4.5" ,"img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Clothcleaning", "price": 550 ,"duration":"5hr","rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"}
+      ]
+    },
+     {
+      "serviceKey": "services-caring",
+      "serviceName": "Babysitting",
+      "subcategories": [
+        { "name": "Babysitting", "price": 500,"duration":"5hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Babycare", "price": 300,"duration":"2hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Bulb Fitting", "price": 150 ,"duration":"1hr","rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"}
+      ]
+    },
+     {
+      "serviceKey": "services-electrician",
+      "serviceName": "Electrician",
+      "subcategories": [
+        { "name": "Refrigerator Repairing", "price": 500,"duration":"1hr","rating":"4.5" ,"img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Fan Repairing", "price": 300 ,"duration":"1hr","rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"},
+        { "name": "Bulb Fitting", "price": 150,"duration":"1hr" ,"rating":"4.5","img":"assets/cleaning-3979441_1280.jpg"}
+      ]
+    }
+    
+    
+  ]
+}

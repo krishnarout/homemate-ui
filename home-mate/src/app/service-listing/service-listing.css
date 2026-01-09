@@ -1,0 +1,10 @@
+.service-page {
+  display: grid;
+  grid-template-columns: 220px 1fr 300px;
+  gap: 20px;
+}
+
+.cart-panel {
+  position: sticky;
+  top: 80px;
+}

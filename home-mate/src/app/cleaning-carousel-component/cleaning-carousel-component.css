@@ -1,0 +1,101 @@
+.carousel-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 0.2rem;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.carousel-wrapper {
+  position: relative;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none; /* Hide scrollbar */
+}
+
+.card {
+  flex: 0 0 auto;
+  width: 220px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+  padding: 12px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  height: 140px;
+  margin-bottom: 10px;
+}
+
+.card h4 {
+  margin: 0 0 5px 0;
+  font-weight: 600;
+}
+
+.rating {
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.price {
+  font-size: 0.9rem;
+  color: #222;
+}
+
+.current-price {
+  font-weight: 700;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 8px;
+}
+
+.instant {
+  color: #2cbe4e;
+  margin-left: 8px;
+}
+
+.scroll-button {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgb(0 0 0 / 0.15);
+  font-size: 1.4rem;
+  line-height: 1;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

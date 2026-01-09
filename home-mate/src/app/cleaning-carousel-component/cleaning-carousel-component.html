@@ -1,0 +1,50 @@
+<section class="carousel-container">
+  <h2>Cleaning Essentials</h2>
+  <p class="subtitle">Monthly cleaning essential services</p>
+
+  <div class="carousel-wrapper">
+    <div class="carousel" #carousel>
+      <div class="card" *ngFor="let item of carouselData" (click)="openService(item)">
+        <img [src]="item.img" alt="{{ item.title }}" />
+        <h4>{{ item.title }}</h4>
+        <div class="rating">⭐ {{ item.rating }}</div>
+        <div class="price">
+          <span class="current-price">₹{{ item.price }}</span>
+          <!-- <span *ngIf="item.oldPrice" class="old-price">₹{{ item.oldPrice }}</span> -->
+          <!-- <span *ngIf="item.instant" class="instant">⚡ Instant</span> -->
+        </div>
+      </div>
+    </div>
+    <button class="scroll-button" aria-label="Scroll right" (click)="scrollRight()">
+      ➡
+    </button>
+  </div>
+
+
+</section>
+
+<section class="carousel-container">
+  <h2>Cooking Essentials</h2>
+  <p class="subtitle">Monthly cooking essential services</p>
+
+  <div class="carousel-wrapper">
+    <div class="carousel" #carousel>
+      <div class="card" *ngFor="let item of carouselData1" (click)="openService(item)">
+        <img [src]="item.img" alt="{{ item.title }}" />
+        <h4>{{ item.title }}</h4>
+        <div class="rating">⭐ {{ item.rating }}</div>
+        <div class="price">
+          <span class="current-price">₹{{ item.price }}</span>
+          <!-- <span *ngIf="item.oldPrice" class="old-price">₹{{ item.oldPrice }}</span> -->
+          <!-- <span *ngIf="item.instant" class="instant">⚡ Instant</span> -->
+        </div>
+      </div>
+    </div>
+    <button class="scroll-button" aria-label="Scroll right" (click)="scrollRight()">
+      ➡
+    </button>
+  </div>
+
+
+</section>
+
